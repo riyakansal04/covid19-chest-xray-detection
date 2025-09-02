@@ -59,9 +59,9 @@ The dataset contains **672 chest X-ray images**:
 ## 🧑‍💻 How to Run
 
 1. Clone the repository:
-  ```bash
-  git clone https://github.com/riyakansal04/covid19-chest-xray-detection.git
-  cd covid19-chest-xray-detection
+    ```bash
+    git clone https://github.com/riyakansal04/covid19-chest-xray-detection.git
+    cd covid19-chest-xray-detection
 
 2.Install dependencies:
   ```bash
@@ -70,6 +70,8 @@ The dataset contains **672 chest X-ray images**:
 3.Run the Jupyter Notebook:
   ```bash
   jupyter notebook covid_cnn.ipynb
+
+---
 
 ## 📌 Future Work
 1. Deploy trained model as a Flask/Streamlit web app
