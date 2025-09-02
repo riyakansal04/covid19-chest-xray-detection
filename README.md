@@ -10,7 +10,6 @@ We trained and compared five different architectures:
 - MobileNetV2  
 
 ✅ Achieved **89% accuracy** with Custom CNN  
-✅ Achieved **0.98 AUC** with DenseNet121 (best model)  
 
 ---
 
@@ -63,13 +62,13 @@ The dataset contains **672 chest X-ray images**:
     git clone https://github.com/riyakansal04/covid19-chest-xray-detection.git
     cd covid19-chest-xray-detection
 
-2.Install dependencies:
-  ```bash
-  pip install -r requirements.txt
+2. Install dependencies:
+    ```bash
+    pip install -r requirements.txt
 
-3.Run the Jupyter Notebook:
-  ```bash
-  jupyter notebook covid_cnn.ipynb
+3. Run the Jupyter Notebook:
+    ```bash
+    jupyter notebook covid_cnn.ipynb
 
 ---
 
