@@ -10,7 +10,6 @@ We trained and compared five different architectures:
 - MobileNetV2  
 
 ✅ Achieved **89% accuracy** with Custom CNN  
-
 ---
 
 ## 🛠 Tech Stack
